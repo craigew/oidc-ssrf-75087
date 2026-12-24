@@ -1,5 +1,5 @@
 {
- "issuer": "https://raw.githubusercontent.com/craigew/oidc-ssrf-75087/main",
+ "issuer": "https://evil.example.com/mismatch",
  "authorization_endpoint": "https://raw.githubusercontent.com/craigew/oidc-ssrf-75087/main/authorize",
  "token_endpoint": "https://raw.githubusercontent.com/craigew/oidc-ssrf-75087/main/token",
  "jwks_uri": "https://raw.githubusercontent.com/craigew/oidc-ssrf-75087/main/jwks",
